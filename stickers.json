@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "total": 20,
+  "version": 2,
+  "total": 40,
   "packs": [
     {
       "folder": "cute_cats",
@@ -189,6 +189,198 @@
           "path": "packs/meme_reactions/05.webp",
           "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/meme_reactions/05.webp",
           "size_bytes": 13676,
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    {
+      "folder": "love_puung",
+      "source_pack": "lovepuuung",
+      "name": "Любовь и Нежность",
+      "emoji": "💕",
+      "stickers": [
+        {
+          "file": "01.webp",
+          "path": "packs/love_puung/01.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/love_puung/01.webp",
+          "size_bytes": 42522,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "02.webp",
+          "path": "packs/love_puung/02.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/love_puung/02.webp",
+          "size_bytes": 34482,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "03.webp",
+          "path": "packs/love_puung/03.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/love_puung/03.webp",
+          "size_bytes": 41094,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "04.webp",
+          "path": "packs/love_puung/04.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/love_puung/04.webp",
+          "size_bytes": 20082,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "05.webp",
+          "path": "packs/love_puung/05.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/love_puung/05.webp",
+          "size_bytes": 18946,
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    {
+      "folder": "bunny_boo",
+      "source_pack": "bunny_Boo",
+      "name": "Милый Зайка",
+      "emoji": "🐰",
+      "stickers": [
+        {
+          "file": "01.webp",
+          "path": "packs/bunny_boo/01.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/bunny_boo/01.webp",
+          "size_bytes": 25194,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "02.webp",
+          "path": "packs/bunny_boo/02.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/bunny_boo/02.webp",
+          "size_bytes": 25426,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "03.webp",
+          "path": "packs/bunny_boo/03.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/bunny_boo/03.webp",
+          "size_bytes": 21930,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "04.webp",
+          "path": "packs/bunny_boo/04.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/bunny_boo/04.webp",
+          "size_bytes": 20132,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "05.webp",
+          "path": "packs/bunny_boo/05.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/bunny_boo/05.webp",
+          "size_bytes": 21160,
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    {
+      "folder": "spring_manul",
+      "source_pack": "SpringManul",
+      "name": "Кот Манул",
+      "emoji": "🐱",
+      "stickers": [
+        {
+          "file": "01.webp",
+          "path": "packs/spring_manul/01.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/spring_manul/01.webp",
+          "size_bytes": 34552,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "02.webp",
+          "path": "packs/spring_manul/02.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/spring_manul/02.webp",
+          "size_bytes": 32648,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "03.webp",
+          "path": "packs/spring_manul/03.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/spring_manul/03.webp",
+          "size_bytes": 39680,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "04.webp",
+          "path": "packs/spring_manul/04.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/spring_manul/04.webp",
+          "size_bytes": 26476,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "05.webp",
+          "path": "packs/spring_manul/05.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/spring_manul/05.webp",
+          "size_bytes": 25364,
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    {
+      "folder": "monkey_nino",
+      "source_pack": "monkey_nino",
+      "name": "Обезьянка Нино",
+      "emoji": "🐵",
+      "stickers": [
+        {
+          "file": "01.webp",
+          "path": "packs/monkey_nino/01.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/monkey_nino/01.webp",
+          "size_bytes": 13252,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "02.webp",
+          "path": "packs/monkey_nino/02.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/monkey_nino/02.webp",
+          "size_bytes": 35236,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "03.webp",
+          "path": "packs/monkey_nino/03.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/monkey_nino/03.webp",
+          "size_bytes": 8292,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "04.webp",
+          "path": "packs/monkey_nino/04.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/monkey_nino/04.webp",
+          "size_bytes": 11206,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "05.webp",
+          "path": "packs/monkey_nino/05.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/monkey_nino/05.webp",
+          "size_bytes": 30636,
           "width": 512,
           "height": 512
         }

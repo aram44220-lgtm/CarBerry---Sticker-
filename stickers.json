@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "total": 20,
+  "packs": [
+    {
+      "folder": "cute_cats",
+      "source_pack": "PinkPussyCat",
+      "name": "Котики Каваий",
+      "emoji": "😸",
+      "stickers": [
+        {
+          "file": "01.webp",
+          "path": "packs/cute_cats/01.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/cute_cats/01.webp",
+          "size_bytes": 25884,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "02.webp",
+          "path": "packs/cute_cats/02.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/cute_cats/02.webp",
+          "size_bytes": 31628,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "03.webp",
+          "path": "packs/cute_cats/03.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/cute_cats/03.webp",
+          "size_bytes": 22648,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "04.webp",
+          "path": "packs/cute_cats/04.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/cute_cats/04.webp",
+          "size_bytes": 30604,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "05.webp",
+          "path": "packs/cute_cats/05.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/cute_cats/05.webp",
+          "size_bytes": 32038,
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    {
+      "folder": "funny_dogs",
+      "source_pack": "BaldoDog",
+      "name": "Пёсики Балдо",
+      "emoji": "🐶",
+      "stickers": [
+        {
+          "file": "01.webp",
+          "path": "packs/funny_dogs/01.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/funny_dogs/01.webp",
+          "size_bytes": 18694,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "02.webp",
+          "path": "packs/funny_dogs/02.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/funny_dogs/02.webp",
+          "size_bytes": 8162,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "03.webp",
+          "path": "packs/funny_dogs/03.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/funny_dogs/03.webp",
+          "size_bytes": 7496,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "04.webp",
+          "path": "packs/funny_dogs/04.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/funny_dogs/04.webp",
+          "size_bytes": 26054,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "05.webp",
+          "path": "packs/funny_dogs/05.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/funny_dogs/05.webp",
+          "size_bytes": 35006,
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    {
+      "folder": "pepe_vibes",
+      "source_pack": "PEPEtop",
+      "name": "Пепе Вайб",
+      "emoji": "🐸",
+      "stickers": [
+        {
+          "file": "01.webp",
+          "path": "packs/pepe_vibes/01.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/pepe_vibes/01.webp",
+          "size_bytes": 25768,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "02.webp",
+          "path": "packs/pepe_vibes/02.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/pepe_vibes/02.webp",
+          "size_bytes": 26954,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "03.webp",
+          "path": "packs/pepe_vibes/03.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/pepe_vibes/03.webp",
+          "size_bytes": 25822,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "04.webp",
+          "path": "packs/pepe_vibes/04.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/pepe_vibes/04.webp",
+          "size_bytes": 28050,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "05.webp",
+          "path": "packs/pepe_vibes/05.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/pepe_vibes/05.webp",
+          "size_bytes": 36874,
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    {
+      "folder": "meme_reactions",
+      "source_pack": "Meme_stickers",
+      "name": "Мемы и Реакции",
+      "emoji": "🤣",
+      "stickers": [
+        {
+          "file": "01.webp",
+          "path": "packs/meme_reactions/01.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/meme_reactions/01.webp",
+          "size_bytes": 27750,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "02.webp",
+          "path": "packs/meme_reactions/02.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/meme_reactions/02.webp",
+          "size_bytes": 20632,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "03.webp",
+          "path": "packs/meme_reactions/03.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/meme_reactions/03.webp",
+          "size_bytes": 18448,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "04.webp",
+          "path": "packs/meme_reactions/04.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/meme_reactions/04.webp",
+          "size_bytes": 17450,
+          "width": 512,
+          "height": 512
+        },
+        {
+          "file": "05.webp",
+          "path": "packs/meme_reactions/05.webp",
+          "url": "https://cdn.jsdelivr.net/gh/aram44220-lgtm/CarBerry---Sticker-@main/packs/meme_reactions/05.webp",
+          "size_bytes": 13676,
+          "width": 512,
+          "height": 512
+        }
+      ]
+    }
+  ]
+}
